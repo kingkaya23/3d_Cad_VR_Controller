@@ -1,2 +1,5 @@
 # 3d_Cad_VR_Controller
-vr 3d cad controller ... review please let me know of any improvements 
+
+Python bridge that lets SteamVR controllers rotate, pan, zoom, and undo/redo in SolidWorks.
+
+For topics, you could add: solidworks, vr, steamvr, openvr, python, cad, pywin32.
